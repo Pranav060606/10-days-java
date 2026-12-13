@@ -6,6 +6,5 @@ public class palindrome {
                 System.out.println(i+""+j+""+i);
             }
         }
-    }
-    
+    }   
 }
