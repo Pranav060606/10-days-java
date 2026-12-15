@@ -9,16 +9,19 @@ public class linkedlistsum {
     }
     public static void main(String[] args) {
         main head = build(1,2,3,4,5,6,7,8,9,10);
-        // main curr = head;
+        main curr = head;
+        
         //count is used to get the no of iterations
-        main slow = head;
-        main fast = head;
-        int count = 0;
-        while(fast!= null && fast.next!=null){
-            slow = slow.next;
-            fast = fast.next.next;
-            System.out.println("Middle element in the iteration "+(++count)+" is "+slow.val);
-        }
+        // main slow = head;
+        // main fast = head;
+        // int count = 0;
+        // while(fast!= null && fast.next!=null){
+        //     slow = slow.next;
+        //     fast = fast.next.next;
+        //     System.out.println("Middle element in the iteration "+(++count)+" is "+slow.val);
+        // }
+
+        //for reversing the linkedlist
         // main prev = null;  
         // while(curr != null){
         //     main next = curr.next;
