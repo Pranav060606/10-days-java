@@ -9,16 +9,24 @@ public class linkedlistsum {
     }
     public static void main(String[] args) {
         main head = build(1,2,3,4,5,6,7,8,9,10);
-        main curr = head;
-        main prev = null;  
-        while(curr != null){
-            main next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next; 
+        // main curr = head;
+        main slow = head;
+        main fast = head;
+        int count = 0;
+        while(fast!= null && fast.next!=null){
+            slow = slow.next;
+            fast = fast.next.next;
+            System.out.println("Middle element in the iteration "+(++count)+" is "+slow.val);
         }
-        head = prev;
-        display(head);
+        // main prev = null;  
+        // while(curr != null){
+        //     main next = curr.next;
+        //     curr.next = prev;
+        //     prev = curr;
+        //     curr = next; 
+        // }
+        // head = prev;
+        // display(head);
         // int sum = 0;
         // int even = 0;
         // int odd = 0;
