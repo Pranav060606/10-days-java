@@ -8,8 +8,8 @@ public class linkedlistsum {
         }
     }
     public static void main(String[] args) {
-        main head = build(1,2,3,4,5,6,7,8,9,10);
-        main curr = head;
+        // main head = build(1,2,3,4,5,6,7,8,9,10);
+        // main curr = head;
         
         //count is used to get the no of iterations
         // main slow = head;
