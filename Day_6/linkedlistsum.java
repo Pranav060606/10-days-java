@@ -14,7 +14,7 @@ public class linkedlistsum {
         while(curr != null){
             main next = curr.next;
             curr.next = prev;
-            prev = next;
+            prev = curr;
             curr = next; 
         }
         head = prev;
