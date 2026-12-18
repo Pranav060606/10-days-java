@@ -3,6 +3,7 @@ public class tree {
     static class node{
         int data;
         node left,right;
+        int height;
         node(int data){
             this.data = data;
         }
@@ -56,6 +57,14 @@ public class tree {
         postorder(head.right);
         System.out.print(head.data+ " ");
     }
+    static void levelorder(node root){
+        if(root!=null){
+            root.height++;
+            if(root.left!=null || root.right!=null){
+                root.height++;
+            }
+        }
+    }
     public static void main(String[] args) {
         node root = new node(1);
         root.left = new node(2);
@@ -65,6 +74,6 @@ public class tree {
         root.right.left = new node(6);
         root.right.right = new node(7);
         postorder(root);
-
+        levelorder(root);
     } 
 }
