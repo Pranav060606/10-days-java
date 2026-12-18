@@ -7,14 +7,11 @@ public class nodecount {
             this.data = data;
         }
     }
-    static void Height(Node root){
-        if(root!=null){
-            root.height++;
-            if(root.left!=null || root.right!=null){
-                root.height++;
-            }
+    static int Height(Node root){
+        if(root==null){
+            return 0;
         }
-        System.out.println(root.height);
+        return 1 + Math.max(Height(root.left),Height(root.right));
     }
     public static void main(String[] args) {
         Node root = new Node(1);
@@ -23,7 +20,6 @@ public class nodecount {
         root.left.left = new Node(4);
         root.left.right = new Node(5);
         root.right.left = new Node(6);
-        Height(root);
-    }
-    
+        System.out.println(Height(root));
+    }   
 }
